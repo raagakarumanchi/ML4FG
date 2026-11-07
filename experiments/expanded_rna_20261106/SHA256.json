@@ -1,0 +1,15 @@
+{
+  "01_scgpt_frozen_baseline.ipynb": "0fcca481854afa49f162c645c2b85201dd14acd5ad4b9229b6810210c75baf50",
+  "02_transcriptformer_frozen_baseline.ipynb": "b835f371286c45bfa4629251c1b0c9c057e5759cf523ce4ab4e584f5be3f8faf",
+  "03_brisc_exploratory.ipynb": "a34ae7135541e164ccbabe60e5aec2c33424d70156bd9ff9586a67d8dccdd3bd",
+  "DATA_STATUS.md": "195079d2cffed02d4a508e423a3b091ab06582dfd9647264ee20a6f3f6f900b4",
+  "Japanese_catalog_RNA_manifest.json": "2a149ce14ef35c023735ab24fe6770ad17145228f42491d831e38d145bb76605",
+  "README.md": "cbdf5965c2dfb58679757269b8c3fc47bb682cf7d559f743609b79a5f49bc29a",
+  "prepare_cima.py": "3bc9c4a8b0066be05c375bb5a5239700028f0d07a8f3cc3800a9b82435b3ee31",
+  "prepare_japanese.py": "335c1df9cd3b63dbbb564459152260ae8500cb34b9e1fe6522dedf56ee6ce33f",
+  "run_baselines.py": "ca82d96250e3b0a913b70e354f9f2a4d033b44f391ad7c4276255beca6d113d1",
+  "run_brisc.py": "8ad4ed360a6109ce7abb7a0d10db0cfa63f3d5e92fa6d2794a1ab82eacd7eaab",
+  "run_cima_scgpt.py": "1c4e098e347d38856d37c6e6122bccc995ae0ec174bdf1d9c52e39ea8af75737",
+  "run_cima_tf.py": "7ba0e46fff4d6bcd8b6cb1771ddf663eb153127af5e89f83b92051843f172ce5",
+  "setup_env.py": "c9b145b6432ee55428a5d42a6670a394c7bd3e04fae2e45260a9439977457a52"
+}

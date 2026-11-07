@@ -1,0 +1,716 @@
+{
+  "publication": "https://www.nature.com/articles/s42003-026-10518-z",
+  "sample_manifest_source": "Supplementary Data 1, columns B:H and K:L",
+  "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-026-10518-z/MediaObjects/42003_2026_10518_MOESM3_ESM.xlsx",
+  "study_donors": 105,
+  "published_sample_records": 143,
+  "published_RNA_sample_records": 130,
+  "RNA_donors_with_available_processed_archive": 88,
+  "selection": "One available RNA sample per canonical donor; prefer original visit, otherwise available repeat visit. RNA counts only. Release subset, not all 105 study participants.",
+  "samples": [
+    {
+      "sample": "Todai_001",
+      "donor_id": "Japanese_catalog:todai_001",
+      "age": "66",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_002",
+      "donor_id": "Japanese_catalog:todai_002",
+      "age": "73",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_003",
+      "donor_id": "Japanese_catalog:todai_003",
+      "age": "67",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_004",
+      "donor_id": "Japanese_catalog:todai_004",
+      "age": "66",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_005",
+      "donor_id": "Japanese_catalog:todai_005",
+      "age": "74",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_006",
+      "donor_id": "Japanese_catalog:todai_006",
+      "age": "77",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_009",
+      "donor_id": "Japanese_catalog:todai_009",
+      "age": "52",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_010",
+      "donor_id": "Japanese_catalog:todai_010",
+      "age": "69",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_011",
+      "donor_id": "Japanese_catalog:todai_011",
+      "age": "69",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_016",
+      "donor_id": "Japanese_catalog:todai_016",
+      "age": "57",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_017",
+      "donor_id": "Japanese_catalog:todai_017",
+      "age": "75",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_018",
+      "donor_id": "Japanese_catalog:todai_018",
+      "age": "69",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_019",
+      "donor_id": "Japanese_catalog:todai_019",
+      "age": "74",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_020",
+      "donor_id": "Japanese_catalog:todai_020",
+      "age": "64",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_021",
+      "donor_id": "Japanese_catalog:todai_021",
+      "age": "60",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_022",
+      "donor_id": "Japanese_catalog:todai_022",
+      "age": "83",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_023",
+      "donor_id": "Japanese_catalog:todai_023",
+      "age": "80",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_024",
+      "donor_id": "Japanese_catalog:todai_024",
+      "age": "82",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_026",
+      "donor_id": "Japanese_catalog:todai_026",
+      "age": "65",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_027",
+      "donor_id": "Japanese_catalog:todai_027",
+      "age": "79",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_028",
+      "donor_id": "Japanese_catalog:todai_028",
+      "age": "58",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_030",
+      "donor_id": "Japanese_catalog:todai_030",
+      "age": "82",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_031",
+      "donor_id": "Japanese_catalog:todai_031",
+      "age": "66",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_032",
+      "donor_id": "Japanese_catalog:todai_032",
+      "age": "72",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_033",
+      "donor_id": "Japanese_catalog:todai_033",
+      "age": "82",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_035",
+      "donor_id": "Japanese_catalog:todai_035",
+      "age": "81",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_036",
+      "donor_id": "Japanese_catalog:todai_036",
+      "age": "72",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_037",
+      "donor_id": "Japanese_catalog:todai_037",
+      "age": "82",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_038",
+      "donor_id": "Japanese_catalog:todai_038",
+      "age": "64",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_039",
+      "donor_id": "Japanese_catalog:todai_039",
+      "age": "82",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_040",
+      "donor_id": "Japanese_catalog:todai_040",
+      "age": "85",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_041",
+      "donor_id": "Japanese_catalog:todai_041",
+      "age": "63",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_043",
+      "donor_id": "Japanese_catalog:todai_043",
+      "age": "69",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_044",
+      "donor_id": "Japanese_catalog:todai_044",
+      "age": "64",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_045",
+      "donor_id": "Japanese_catalog:todai_045",
+      "age": "85",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_046",
+      "donor_id": "Japanese_catalog:todai_046",
+      "age": "72",
+      "sex": "M",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_048",
+      "donor_id": "Japanese_catalog:todai_048",
+      "age": "50",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_049",
+      "donor_id": "Japanese_catalog:todai_049",
+      "age": "65",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_050",
+      "donor_id": "Japanese_catalog:todai_050",
+      "age": "71",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_051",
+      "donor_id": "Japanese_catalog:todai_051",
+      "age": "75",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_052",
+      "donor_id": "Japanese_catalog:todai_052",
+      "age": "64",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_053",
+      "donor_id": "Japanese_catalog:todai_053",
+      "age": "72",
+      "sex": "F",
+      "published_cohort": "old_cohort_1",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_081",
+      "donor_id": "Japanese_catalog:todai_015",
+      "age": "",
+      "sex": "",
+      "published_cohort": "old_cohort_timepoint-2",
+      "repeat_visit": true
+    },
+    {
+      "sample": "Todai_093",
+      "donor_id": "Japanese_catalog:todai_014",
+      "age": "",
+      "sex": "",
+      "published_cohort": "old_cohort_timepoint-2",
+      "repeat_visit": true
+    },
+    {
+      "sample": "Todai_098",
+      "donor_id": "Japanese_catalog:todai_042",
+      "age": "",
+      "sex": "",
+      "published_cohort": "old_cohort_timepoint-2",
+      "repeat_visit": true
+    },
+    {
+      "sample": "Todai_099",
+      "donor_id": "Japanese_catalog:todai_025",
+      "age": "",
+      "sex": "",
+      "published_cohort": "old_cohort_timepoint-2",
+      "repeat_visit": true
+    },
+    {
+      "sample": "Todai_104",
+      "donor_id": "Japanese_catalog:todai_008",
+      "age": "",
+      "sex": "",
+      "published_cohort": "old_cohort_timepoint-2",
+      "repeat_visit": true
+    },
+    {
+      "sample": "Todai_108",
+      "donor_id": "Japanese_catalog:todai_007",
+      "age": "",
+      "sex": "",
+      "published_cohort": "old_cohort_timepoint-2",
+      "repeat_visit": true
+    },
+    {
+      "sample": "Todai_245",
+      "donor_id": "Japanese_catalog:todai_245",
+      "age": "56",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_246",
+      "donor_id": "Japanese_catalog:todai_246",
+      "age": "34",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_247",
+      "donor_id": "Japanese_catalog:todai_247",
+      "age": "33",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_248",
+      "donor_id": "Japanese_catalog:todai_248",
+      "age": "27",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_249",
+      "donor_id": "Japanese_catalog:todai_249",
+      "age": "32",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_250",
+      "donor_id": "Japanese_catalog:todai_250",
+      "age": "28",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_251",
+      "donor_id": "Japanese_catalog:todai_251",
+      "age": "60",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_252",
+      "donor_id": "Japanese_catalog:todai_252",
+      "age": "34",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_253",
+      "donor_id": "Japanese_catalog:todai_253",
+      "age": "25",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_254",
+      "donor_id": "Japanese_catalog:todai_254",
+      "age": "46",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_256",
+      "donor_id": "Japanese_catalog:todai_256",
+      "age": "34",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_257",
+      "donor_id": "Japanese_catalog:todai_257",
+      "age": "47",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_258",
+      "donor_id": "Japanese_catalog:todai_258",
+      "age": "35",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_259",
+      "donor_id": "Japanese_catalog:todai_259",
+      "age": "45",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_260",
+      "donor_id": "Japanese_catalog:todai_260",
+      "age": "28",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_261",
+      "donor_id": "Japanese_catalog:todai_261",
+      "age": "34",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_262",
+      "donor_id": "Japanese_catalog:todai_262",
+      "age": "29",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_263",
+      "donor_id": "Japanese_catalog:todai_263",
+      "age": "43",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_264",
+      "donor_id": "Japanese_catalog:todai_264",
+      "age": "49",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_265",
+      "donor_id": "Japanese_catalog:todai_265",
+      "age": "35",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_266",
+      "donor_id": "Japanese_catalog:todai_266",
+      "age": "44",
+      "sex": "M",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_463",
+      "donor_id": "Japanese_catalog:todai_463",
+      "age": "67",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_464",
+      "donor_id": "Japanese_catalog:todai_464",
+      "age": "74",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_465",
+      "donor_id": "Japanese_catalog:todai_465",
+      "age": "74",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_466",
+      "donor_id": "Japanese_catalog:todai_466",
+      "age": "67",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_467",
+      "donor_id": "Japanese_catalog:todai_467",
+      "age": "81",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_468",
+      "donor_id": "Japanese_catalog:todai_468",
+      "age": "77",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_469",
+      "donor_id": "Japanese_catalog:todai_469",
+      "age": "81",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_470",
+      "donor_id": "Japanese_catalog:todai_470",
+      "age": "72",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_472",
+      "donor_id": "Japanese_catalog:todai_472",
+      "age": "80",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_473",
+      "donor_id": "Japanese_catalog:todai_473",
+      "age": "83",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_474",
+      "donor_id": "Japanese_catalog:todai_474",
+      "age": "71",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_475",
+      "donor_id": "Japanese_catalog:todai_475",
+      "age": "81",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_476",
+      "donor_id": "Japanese_catalog:todai_476",
+      "age": "78",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_477",
+      "donor_id": "Japanese_catalog:todai_477",
+      "age": "77",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_478",
+      "donor_id": "Japanese_catalog:todai_478",
+      "age": "76",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_479",
+      "donor_id": "Japanese_catalog:todai_479",
+      "age": "76",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_480",
+      "donor_id": "Japanese_catalog:todai_480",
+      "age": "74",
+      "sex": "F",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_481",
+      "donor_id": "Japanese_catalog:todai_481",
+      "age": "75",
+      "sex": "M",
+      "published_cohort": "old_cohort_additional",
+      "repeat_visit": false
+    },
+    {
+      "sample": "Todai_485",
+      "donor_id": "Japanese_catalog:todai_485",
+      "age": "41",
+      "sex": "F",
+      "published_cohort": "young_cohort",
+      "repeat_visit": false
+    }
+  ]
+}
