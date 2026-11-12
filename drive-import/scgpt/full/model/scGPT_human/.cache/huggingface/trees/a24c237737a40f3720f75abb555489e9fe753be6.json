@@ -1,0 +1,24 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 1519,
+   "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+  },
+  "args.json": {
+   "size": 1300,
+   "blob_id": "44b52cb4243e326f4fffaf7674d1639c7d3d2a21"
+  },
+  "best_model.pt": {
+   "size": 205385258,
+   "blob_id": "73fe307cc8fbaa1b8011985cda843cb842fe2d57",
+   "lfs_sha256": "6cb5d451ab5c4b33eb673adbe4fddc61d2389df1b89b7651a9fe2e557572b922",
+   "lfs_size": 205385258,
+   "xet_hash": "271f6735e390f226578dcb3c0cc8058ff56195ea85e1b9ae4339f3da73c4065f"
+  },
+  "vocab.json": {
+   "size": 1317639,
+   "blob_id": "b20d3ca0efc52e1511e31a5bd14f462d18ba1636"
+  }
+ }
+}

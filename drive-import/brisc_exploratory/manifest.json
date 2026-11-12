@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "cells": 20000,
+  "seed": 0,
+  "purpose": "exploratory only; fitted jointly on sampled cells; not the train-only PCA+LR benchmark"
+}

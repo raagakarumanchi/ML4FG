@@ -1,0 +1,74 @@
+Reading RNA archive Todai_041
+FAILED Todai_041 Traceback (most recent call last):
+  File "/content/ml4fg_code/prepare_japanese.py", line 70, in fetch
+    try:return load_sample(s,info[s['sample']],a.cap,directory)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_code/prepare_japanese.py", line 36, in load_sample
+    for frame in pd.read_csv(tar.extractfile(member),sep='\t',index_col=0,chunksize=512):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/common.py", line 904, in get_handle
+    handle = TextIOWrapper(
+             ^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/tarfile.py", line 648, in seekable
+    return self.fileobj.seekable()
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_Stream' object has no attribute 'seekable'
+
+Traceback (most recent call last):
+  File "/content/ml4fg_code/prepare_japanese.py", line 85, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/content/ml4fg_code/prepare_japanese.py", line 78, in main
+    paths=list(pool.map(fetch,samples))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_code/prepare_japanese.py", line 70, in fetch
+    try:return load_sample(s,info[s['sample']],a.cap,directory)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_code/prepare_japanese.py", line 36, in load_sample
+    for frame in pd.read_csv(tar.extractfile(member),sep='\t',index_col=0,chunksize=512):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/pandas/io/common.py", line 904, in get_handle
+    handle = TextIOWrapper(
+             ^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/tarfile.py", line 648, in seekable
+    return self.fileobj.seekable()
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_Stream' object has no attribute 'seekable'
