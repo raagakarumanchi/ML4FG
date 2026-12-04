@@ -1,0 +1,207 @@
+% Compile with latexmk -pdf interim_report_neurips.tex.
+% Keep neurips_2019.sty, references.bib, and the original figures with this file.
+\documentclass{article}
+\usepackage[final,nonatbib]{neurips_2019}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+% Preserve the report's Unicode punctuation with the template's T1 fonts.
+\ifdefined\DeclareUnicodeCharacter
+  \DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\else
+  \catcode"2192=\active
+  \catcode"2013=\active
+  \catcode"2019=\active
+  \protected\def→{\ensuremath{\rightarrow}}
+  \protected\def–{\textendash}
+  \protected\def’{\textquoteright}
+\fi
+
+\usepackage[backend=bibtex,style=numeric-comp,sorting=none,giveninits=true,
+  maxbibnames=3,minbibnames=1,doi=true,url=false,isbn=false]{biblatex}
+\addbibresource{references.bib}
+
+\title{Evaluating Transcriptomic Foundation Models for
+Cross-Population Immune-Cell Annotation}
+
+\author{%
+  Raaga Karumanchi\\
+  \texttt{rk3373}
+  \And
+  Saksham Bhutani\\
+  \texttt{sb5397}
+  \And
+  Ananya Chavadhal\\
+  \texttt{avc2142}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+COMSW4762 -- Machine Learning for Functional Genomics\\
+Columbia University
+\end{center}
+
+\begin{abstract}
+Transcriptomic foundation models may help annotate immune cells across cohorts with limited labeled data. We compared frozen scGPT and TranscriptFormer representations against PCA and scVI using donor-disjoint splits in OneK1K and the Asian Immune Diversity Atlas. For OneK1K-to-AIDA transfer, TF-Sapiens achieved a mean macro-F1 of 0.838 with nearest-neighbor classification and 0.761 with logistic regression. PCA with logistic regression achieved 0.826. Holding out a population within AIDA reduced macro-F1 by at most 0.01 relative to training and testing within AIDA. Adding labeled target donors to classifier training produced modest gains on some tasks. These results establish baselines for testing whether parameter-efficient encoder adaptation improves transfer.
+\end{abstract}
+
+\section{Introduction}
+To what extent can single-cell populations fundamentally change our understanding of cell diversity, including immune cell types, and how does this approach extend to populations historically underrepresented in genomic research? This project aims to contribute to efforts to address systemic disparities in genomics research by exploring approaches that improve immune-cell type annotation across diverse, heterogeneous, and non-European populations. The main objective of this project is to evaluate whether parameter-efficient adaptation of foundation models (i.e., scGPT~\cite{cui2024scgpt} and TranscriptFormer~\cite{pearce2026transcriptformer}) can improve immune-cell type annotation. Although interest in single-cell genomics is growing, non-European populations remain a historically understudied domain; therefore, this question warrants ongoing research. By leveraging the Asian Immune Diversity Atlas~\cite{kock2025aida}, the study aims to measure cell-type annotation accuracy across seven population groups. This is to evaluate how much adaptation improves a frozen scGPT and, separately, a linear classifier. We will extend these comparisons by benchmarking against principal component analysis (PCA)-based classifiers.
+
+The key question is whether updating a small number of model parameters improves performance for heterogeneous non-European population groups, especially when target-population annotations are sparse and full fine-tuning is infeasible. Reliable annotation underpins comparisons of immune-cell type composition and studies of variation across heterogeneous populations. These comparisons matter most in diseases, where immune cell states differ from the healthy references on which annotation models are typically trained. Annotation errors in such cohorts can bias downstream analyses, such as comparisons of cell-type abundance between patients and controls. This concern is sharper for under-represented populations, which often have small labeled disease cohorts despite carrying a substantial disease burden: systemic lupus erythematosus, for example, is more prevalent in individuals of Asian ancestry ~\cite{perez2022lupus}. We therefore also evaluate whether frozen and adapted models transfer to disease-associated immune states. 
+
+Through our analysis, we hypothesize that parameter-efficient adaptation ideas commonly used in language models can increase donor-level predictive accuracy in transcriptomic models, even though they involve fewer trainable parameters than full fine-tuning. We expect that this could make reliable annotation more accessible to heterogeneous non-European populations that lack large labeled datasets. We also want to assess whether the improvements are consistent across groups or biased toward more represented populations.
+
+\section{Data}
+The primary annotation benchmark combines the Asian Immune Diversity Atlas (AIDA) Phase 1 Data Freeze version 2~\cite{aida2025v2}, available through CZ CELLxGENE, with OneK1K~\cite{yazar2022onek1k}. The AIDA release contains 1,265,624 peripheral blood mononuclear cells (PBMCs) from 619 donors across seven population groups in five Asian countries, plus six common controls. We used preprocessed expression matrices and associated metadata and harmonized the cohorts to 19 cell-type labels. The combined benchmark comprised 330,681 retained cells from 1,600 donors. Table~\ref{tab:cohort} lists the counts by population and split.
+
+We also used two disease-associated PBMC datasets. GSE201088~\cite{covid-dataset} contains single-cell RNA sequencing and surface-protein measurements from 4 healthy donors, 16 donors with COVID-19, and 13 recovered donors in India. The Perez et al. lupus cohort~\cite{perez2022lupus} contains over 1.2 million cells from 162 individuals with SLE and 99 controls. The analysis subsets are described below.
+
+We allocated donors to training, validation, and test sets in approximately 60\%, 10\%, and 30\% proportions, respectively. Each donor was assigned to a single split.
+
+\begin{table}[!ht]
+    \centering
+    \caption{Donor and cell counts by population across donor-disjoint training (60\%), validation (10\%), and test (30\%) sets for benchmarking cell-type annotation.}
+    \label{tab:cohort}
+    \small
+    \begin{tabular}{lrrrrrr}
+        \toprule
+        & \multicolumn{3}{c}{Donors}
+        & \multicolumn{3}{c}{Cells} \\
+        \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+        Population & Test & Train & Val & Test & Train & Val \\
+        \midrule
+        European (OneK1K)    & 294 & 589 & 98 & 44,100 & 88,350 & 14,700 \\
+        Singaporean Chinese & 26  & 51  & 8  & 7,800  & 14,985 & 2,400  \\
+        Singaporean Malay   & 18  & 37  & 6  & 5,400  & 11,100 & 1,800  \\
+        Singaporean Indian  & 21  & 42  & 7  & 6,300  & 12,600 & 2,100  \\
+        Japanese            & 45  & 89  & 15 & 13,500 & 26,384 & 4,500  \\
+        Korean              & 50  & 99  & 16 & 15,000 & 29,592 & 4,800  \\
+        Thai                & 18  & 35  & 6  & 5,400  & 10,500 & 1,800  \\
+        Indian (India)      & 9   & 18  & 3  & 2,218  & 4,672  & 680    \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Methods}
+
+\paragraph{Preprocessing and cell retention.}
+For the frozen OneK1K--AIDA benchmark, we randomly subsampled up to 300 cells per AIDA donor and 150 per OneK1K donor. Table~\ref{tab:cohort} gives the realized totals by population and split. OneK1K retained 150 cells per donor in every split. The median was 300 cells per AIDA donor in each split, with ranges of 67--300 for training, 151--300 for validation, and 154--300 for testing. In Setting~B, the fitted classifiers used 589 OneK1K training donors (88,350 cells), 98 OneK1K validation donors (14,700 cells) for model selection where applicable, and 187 AIDA test donors (55,618 cells). For PCA, we normalized each cell to 10,000 counts and applied a $\log(1+x)$ transformation. Candidate genes were restricted to the scGPT vocabulary and required detection in both datasets across all splits. From this shared candidate set, we selected up to 2,000 highly variable genes and fitted up to 50 principal components on training cells. The shared-gene eligibility filter used unlabeled test expression. For scGPT, we mapped expressed genes to the checkpoint vocabulary, binned nonzero raw UMI counts into 50 within-cell quantile bins, capped the sequence at 1,200 tokens including the classification token, and used the 512-dimensional classification-token embedding. The frozen TF-Sapiens evaluation inherited the benchmark cohort, splits, and label mapping. Its notebook stages raw counts using a human Ensembl gene vocabulary, includes an assay token, and uses seeded subsampling above 2,047 expressed genes. The cached embeddings reproduce the reported scores. Their exact producing checkpoint digest and inference settings remain unverified.
+% Source: ML4FG notebooks 01_scgpt_frozen_baseline and 02_transcriptformer_frozen_baseline.
+% Run-level verification: ml4fg-agent-room commit 7c6ba2546fbdd19c535fc5c28b4682934ff184b8.
+
+\paragraph{Training data and pretraining.}
+Labeled training donors supplied the examples for classifier fitting, and validation donors guided hyperparameter selection. We fitted PCA on training cells and projected held-out cells onto the fixed components. We kept scGPT and TF-Sapiens frozen for the original annotation benchmark. Reported exposure to unlabeled AIDA v1 donors makes pretraining overlap possible for scGPT on AIDA v2. Donor-level overlap for TF-Sapiens remains unverified. The reported splits establish donor separation for supervised classifier training. The notebooks specify the whole-human scGPT checkpoint and TF-Sapiens with TranscriptFormer 0.6.1. Donor-level exposure remains unresolved for both cached encoders. For settings A and B, the scVI notebook specifies a 30-dimensional negative-binomial encoder fitted to raw counts from OneK1K training cells. Candidate genes are restricted to genes detected in the training splits of both datasets. Up to 2,000 highly variable genes are selected from normalized, log-transformed OneK1K training expression, and the fitted encoder maps the query cells. Execution provenance for the original scVI result remains unresolved.
+% Verify the checkpoint and pretraining cohorts for each encoder, the number of
+% test donors with known or unknown overlap, and the donors used to fit scVI.
+
+\paragraph{Representations and classifiers.}
+We compared frozen scGPT~\cite{cui2024scgpt}, frozen TF-Sapiens~\cite{pearce2026transcriptformer}, PCA, and scVI~\cite{scvi}. scGPT was pretrained on approximately 33 million single cells. TF-Sapiens is the human-only variant of the TranscriptFormer family, whose largest training corpus comprised up to 112 million cells from 12 species. We included scVI as a baseline alongside PCA because some reference annotations may have been produced using PCA-based workflows.
+
+We evaluated all four representations with logistic regression (LR) and additionally evaluated the two foundation-model representations with a 10-nearest-neighbor classifier (kNN).
+
+The scGPT, TF-Sapiens, and scVI representations contained 512, 2,048, and 30 features per cell, respectively. For LR, we standardized features using training-set statistics and fitted a class-balanced multinomial classifier. We selected the L2 regularization strength using validation macro-F1. The kNN classifier used majority voting among the 10 nearest training cells by cosine similarity.
+
+\paragraph{Coarse cell-type annotation.}
+Donors were the unit of splitting, and individual cells were the unit of prediction. We computed macro-F1 on pooled cells from held-out donors as the unweighted mean of per-class F1 scores. Figure~\ref{fig:baselinecomps} summarizes four evaluation settings.
+\begin{itemize}
+\item \textbf{A. Within OneK1K.} Train and test on disjoint sets of OneK1K donors.
+\item \textbf{B. OneK1K to AIDA.} Train on OneK1K and test on AIDA donors across seven population groups.
+\item \textbf{C. Within AIDA.} Train and test on disjoint sets of AIDA donors.
+\item \textbf{D. Population holdout within AIDA.} Train on six AIDA populations and test on the seventh, repeating the evaluation for each population.
+\end{itemize}
+
+\paragraph{Fine-grained annotation in Thai donors.}
+We used published AIDA annotations to construct five tasks covering B cells, CD4 T cells, CD8 T cells, $\gamma\delta$ T cells, and NK cells. Each classifier predicted the subtype or state of cells from a known parent lineage. Source training donors were Singaporean Chinese, Singaporean Malay, Singaporean Indian, Japanese, or Korean. We added 0, 1, 5, or 20 labeled Thai donors from a 35-donor support pool and evaluated each setting on the same 18 disjoint Thai test donors.
+
+\paragraph{Donor-level SLE prediction.}
+We selected 96 female donors from Perez processing cohort 4. The cohort included 48 European American and 48 Asian donors, with 26 SLE cases and 22 controls in each group. The European American split comprised 32 training, 8 validation, and 8 test donors. We reserved 20 Asian donors (10 cases and 10 controls) for testing and drew 0, 1, 5, or 20 labeled support donors from the remaining 28. We compared LR classifiers using frozen scGPT, training-fitted PCA, or aggregated gene expression. For scGPT and PCA, we averaged classical monocyte representations within each donor to produce a single feature vector for SLE prediction. Each held-out donor contributed one diagnosis score and one predicted class. We calculated AUROC and macro-F1 across donors.
+
+\paragraph{Independent COVID-19 evaluation.}
+We evaluated frozen scGPT on approximately 13,600 labeled cells from 11 COVID-19-positive donors in two BD Rhapsody cartridges~\cite{covid-paper}. The analysis used ten coarse cell-type labels derived from protein-based clusters and excluded unassigned cells. We trained LR and kNN classifiers on OneK1K, all AIDA populations, or AIDA donors from India, then tested on the independent cohort. A fourth setting trained on one COVID-19 cartridge and tested on the other. The cartridge was the unit of holdout for this comparison, and per-class F1 was computed from cell-level predictions on the held-out cartridge. Per-cell donor identifiers were unavailable for this analysis, so performance was summarized at the cartridge level.
+
+\section{Preliminary results}
+
+\paragraph{Coarse cell-type annotation.}
+\textbf{A.} On OneK1K, TF-Sapiens with LR achieved the highest macro-F1 (0.830), followed by scGPT (0.783), scVI (0.764), and PCA (0.743).
+\textbf{B.} For OneK1K-to-AIDA transfer, TF-Sapiens with kNN reached 0.838 mean macro-F1, followed by PCA with LR (0.826), TF-Sapiens with LR (0.761), and scGPT with LR (0.672).
+\textbf{C.} With AIDA training data, all methods reached at least 0.82. TF-Sapiens with LR scored highest (0.953), while scGPT (0.900), PCA (0.905), and scVI (0.914) yielded similar scores. The B-to-C gains were approximately 0.23 for scGPT and 0.19 for TF-Sapiens with LR.
+\textbf{D.} Across the reported methods, holding out an AIDA population reduced macro-F1 by at most 0.01 relative to setting C. Setting B changes both the source population and the dataset. Differences in assay, processing, and reference annotations may contribute to the larger transfer gap.
+
+scVI matched or exceeded PCA in settings A, C, and D, and PCA led scVI in setting B. The relative performance depended on the evaluation setting. The comparison leaves open the extent to which reference annotation workflows influenced the scores.
+
+After harmonization, AIDA donors from India retained three labels: NK cells, platelets, and plasma cells. The heatmap reports these results separately and excludes them from the AIDA mean because the evaluated label set differs.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{baseline_comp.png}
+\caption{Macro-F1 of cell-type annotation per population, for frozen-encoder and baseline methods (PCA, scVI) across evaluation settings A-D.}
+\label{fig:baselinecomps}
+\end{figure}
+
+Figure~\ref{fig:umap} shows UMAP projections of frozen scGPT and TF-Sapiens embeddings. Several AIDA populations overlap in regions associated with the same annotated cell types, while OneK1K cells often occupy distinct regions. The scGPT projection shows a largely connected monocyte region, and the TF-Sapiens projection shows adjacent CD14 and CD16 monocyte regions.
+
+\paragraph{Fine-grained annotation in Thai donors.}
+Figure~\ref{fig:fine-label} compares source-only training with the addition of 20 labeled Thai support donors, using the same 18 held-out donors in both settings. scVI was a strong baseline, and PCA slightly outperformed scGPT on most tasks. With 20 support donors, scGPT B-cell macro-F1 increased by about 1.2 percentage points. Other changes were smaller, including a slight decrease for $\gamma\delta$ T cells. We selected the B-cell and CD4-state tasks for further adaptation experiments.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{umap (proposal).png}
+\caption{UMAPs of frozen scGPT (top) and TranscriptFormer (bottom)
+embeddings, colored by population (left) and cell type (right).}
+\label{fig:umap}
+\end{figure}
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=\linewidth]{fine_label_overview.png}
+\caption{Macro-F1 for five fine-grained AIDA annotation tasks using LR on scGPT, scVI, or PCA representations. Models used zero (left) or 20 (right) labeled Thai support donors and were evaluated on the same 18 held-out Thai donors. The right panel averages three support draws.}
+\label{fig:fine-label}
+\end{figure}
+
+\paragraph{Donor-level SLE prediction.}
+Without Asian support donors, scGPT and aggregated expression each achieved a macro-F1 of 0.850, compared with 0.749 for PCA. With 20 labeled support donors, mean scGPT AUROC increased from 0.940 to 0.973 and macro-F1 remained approximately 0.85 (Figure~\ref{fig:lupus}). Shading reflects variation across three support-donor draws evaluated on the same 20 test donors. Each test donor contributed one diagnosis prediction, and the test set contained 10 SLE cases and 10 controls. To quantify variation across test donors, we drew 2,000 paired bootstrap resamples within diagnosis. Each replicate used the same donors for the zero-support predictions and all three 20-support fits. For frozen scGPT, the mean 20-minus-zero change was $-0.0015$ in macro-F1 (95\% interval $[-0.0911,0.1175]$) and $+0.0333$ in AUROC (95\% interval $[0,0.1033]$). For PCA, the corresponding changes were $+0.0654$ (95\% interval $[-0.0872,0.2190]$) and $+0.0567$ (95\% interval $[-0.0267,0.1600]$). All four intervals include zero and condition on the saved fits and support draws.
+\paragraph{Matched SLE follow-up.}
+We compared Q/V LoRA, feed-forward LoRA, and LayerNorm adaptation with a frozen scGPT L2 logistic-regression baseline using matched 24-cell, 256-token donor inputs. The comparison used 32 European American training donors plus the allowed Asian support donors, eight separate European American validation donors, and the same 20 held-out Asian donors throughout. At 20 support donors, the frozen baseline achieved mean macro-F1 of 0.883 and mean AUROC of 0.973 across three draws. All three adaptation methods tied the frozen baseline on both metrics in each draw. Paired bootstrap resampling within diagnosis gave differences of zero and 95\% intervals of $[0,0]$ for the adapter-versus-baseline contrasts on this fixed test set. These intervals quantify paired differences for the matched follow-up. These paired intervals describe contrasts on this fixed cohort.
+% Source: ml4fg-agent-room, lupus-matched-results branch, reports/results/lupus-matched.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{lupus.png}
+\caption{Lupus prediction using PCA and frozen scGPT features: macro-F1 (left) and AUROC (right) on 20 held-out Asian donors across adaptation budgets. Shading shows the range across three support-donor draws.}
+\label{fig:lupus}
+\end{figure}
+
+\paragraph{Independent COVID-19 evaluation.}
+Across the reference settings in Figure~\ref{fig:covid}, B cells (F1 of 0.82--0.87) and CD14 monocytes (0.85--0.86) were among the most consistently annotated classes. Scores for T and NK cells ranged from 0.28 to 0.72, including 0.28 for CD8 T cells with the full AIDA reference. CD16 monocytes and platelets scored near zero across settings. Training on one COVID-19 cartridge modestly improved T- and NK-cell annotation relative to the OneK1K reference and reduced plasma-cell performance. The AIDA India reference offered only three shared labels. Differences in label coverage, assay, and disease state limit interpretation of the transfer results.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{covid.png}
+\caption{Per-class F1 of frozen scGPT (linear probe) on the Indian COVID-19 cohort (GSE201088)}
+\label{fig:covid}
+\end{figure}
+
+\section{Next steps}
+Classifier-only adaptation yielded small and inconsistent improvements (Figures~\ref{fig:fine-label} and~\ref{fig:lupus}). The matched SLE follow-up tested low-rank adaptation (LoRA)~\cite{hu2022lora} and other encoder adaptations. The remaining work includes extending matched comparisons across support budgets, baselines, and cohorts. We will focus on three settings.
+\begin{itemize}
+\item B-cell subtype and CD4-state annotation in Thai donors.
+\item OneK1K-to-AIDA transfer, with emphasis on T-cell subtypes and na\"{i}ve and memory B cells.
+\item Donor-level SLE prediction in Asian donors.
+\end{itemize}
+
+We will compare LoRA with classifier-only adaptation, PCA, scVI, and kNN at budgets of 0, 1, 5, and 20 labeled target donors. For each nonzero budget, we will use three support draws and keep the test donors fixed. We will report macro-F1 and per-class F1 for annotation, along with macro-F1 and AUROC for SLE prediction.
+
+A within-Perez annotation analysis using shared labels and donor-disjoint splits would help assess whether a transfer gap persists with the platform and processing cohort held fixed. The planned comparison pairs cross-group transfer with a within-group reference on identical held-out Asian donors and query cells, with matched training budgets and model selection. The shared-label manifest and donor-level class coverage still need verification. This analysis would complement the OneK1K-to-AIDA comparison, while differences in task and cohort composition would still limit direct comparison. We will use the independent COVID-19 cohort as a secondary check of out-of-distribution performance.
+
+\printbibliography[title={References}]
+\end{document}
