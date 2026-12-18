@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.h5ad
+*.h5
+*.npy
+*.npz
+*.pt
+*.pth
+*.log
+*.zip
+.venv/
+tf_venv/
+ml4fg_env/
