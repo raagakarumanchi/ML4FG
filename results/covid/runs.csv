@@ -1,0 +1,101 @@
+method,train,test,cells_per_class,draw,macro_f1
+frozen+LR,B3,B7,10,0,0.600
+frozen+LR (AIDA+target),B3,B7,10,0,0.675
+LoRA,B3,B7,10,0,0.734
+LoRA (AIDA→target),B3,B7,10,0,0.707
+last-2-layers,B3,B7,10,0,0.563
+frozen+LR,B3,B7,10,1,0.530
+frozen+LR (AIDA+target),B3,B7,10,1,0.676
+LoRA,B3,B7,10,1,0.706
+LoRA (AIDA→target),B3,B7,10,1,0.760
+last-2-layers,B3,B7,10,1,0.640
+frozen+LR,B3,B7,10,2,0.654
+frozen+LR (AIDA+target),B3,B7,10,2,0.706
+LoRA,B3,B7,10,2,0.717
+LoRA (AIDA→target),B3,B7,10,2,0.750
+last-2-layers,B3,B7,10,2,0.700
+frozen+LR,B3,B7,50,0,0.639
+frozen+LR (AIDA+target),B3,B7,50,0,0.733
+LoRA,B3,B7,50,0,0.715
+LoRA (AIDA→target),B3,B7,50,0,0.758
+last-2-layers,B3,B7,50,0,0.721
+frozen+LR,B3,B7,50,1,0.623
+frozen+LR (AIDA+target),B3,B7,50,1,0.711
+LoRA,B3,B7,50,1,0.731
+LoRA (AIDA→target),B3,B7,50,1,0.738
+last-2-layers,B3,B7,50,1,0.711
+frozen+LR,B3,B7,50,2,0.714
+frozen+LR (AIDA+target),B3,B7,50,2,0.735
+LoRA,B3,B7,50,2,0.768
+LoRA (AIDA→target),B3,B7,50,2,0.766
+last-2-layers,B3,B7,50,2,0.667
+frozen+LR,B3,B7,200,0,0.723
+frozen+LR (AIDA+target),B3,B7,200,0,0.739
+LoRA,B3,B7,200,0,0.740
+LoRA (AIDA→target),B3,B7,200,0,0.760
+last-2-layers,B3,B7,200,0,0.737
+frozen+LR,B3,B7,200,1,0.730
+frozen+LR (AIDA+target),B3,B7,200,1,0.752
+LoRA,B3,B7,200,1,0.751
+LoRA (AIDA→target),B3,B7,200,1,0.752
+last-2-layers,B3,B7,200,1,0.744
+frozen+LR,B3,B7,200,2,0.693
+frozen+LR (AIDA+target),B3,B7,200,2,0.747
+LoRA,B3,B7,200,2,0.735
+LoRA (AIDA→target),B3,B7,200,2,0.750
+last-2-layers,B3,B7,200,2,0.717
+frozen+LR,B3,B7,all,0,0.749
+frozen+LR (AIDA+target),B3,B7,all,0,0.739
+LoRA,B3,B7,all,0,0.752
+LoRA (AIDA→target),B3,B7,all,0,0.754
+last-2-layers,B3,B7,all,0,0.734
+frozen+LR,B7,B3,10,0,0.626
+frozen+LR (AIDA+target),B7,B3,10,0,0.818
+LoRA,B7,B3,10,0,0.723
+LoRA (AIDA→target),B7,B3,10,0,0.884
+last-2-layers,B7,B3,10,0,0.723
+frozen+LR,B7,B3,10,1,0.758
+frozen+LR (AIDA+target),B7,B3,10,1,0.791
+LoRA,B7,B3,10,1,0.790
+LoRA (AIDA→target),B7,B3,10,1,0.858
+last-2-layers,B7,B3,10,1,0.802
+frozen+LR,B7,B3,10,2,0.718
+frozen+LR (AIDA+target),B7,B3,10,2,0.713
+LoRA,B7,B3,10,2,0.817
+LoRA (AIDA→target),B7,B3,10,2,0.913
+last-2-layers,B7,B3,10,2,0.787
+frozen+LR,B7,B3,50,0,0.739
+frozen+LR (AIDA+target),B7,B3,50,0,0.845
+LoRA,B7,B3,50,0,0.839
+LoRA (AIDA→target),B7,B3,50,0,0.914
+last-2-layers,B7,B3,50,0,0.771
+frozen+LR,B7,B3,50,1,0.630
+frozen+LR (AIDA+target),B7,B3,50,1,0.850
+LoRA,B7,B3,50,1,0.803
+LoRA (AIDA→target),B7,B3,50,1,0.894
+last-2-layers,B7,B3,50,1,0.804
+frozen+LR,B7,B3,50,2,0.659
+frozen+LR (AIDA+target),B7,B3,50,2,0.821
+LoRA,B7,B3,50,2,0.775
+LoRA (AIDA→target),B7,B3,50,2,0.897
+last-2-layers,B7,B3,50,2,0.729
+frozen+LR,B7,B3,200,0,0.789
+frozen+LR (AIDA+target),B7,B3,200,0,0.865
+LoRA,B7,B3,200,0,0.890
+LoRA (AIDA→target),B7,B3,200,0,0.924
+last-2-layers,B7,B3,200,0,0.856
+frozen+LR,B7,B3,200,1,0.821
+frozen+LR (AIDA+target),B7,B3,200,1,0.864
+LoRA,B7,B3,200,1,0.884
+LoRA (AIDA→target),B7,B3,200,1,0.928
+last-2-layers,B7,B3,200,1,0.861
+frozen+LR,B7,B3,200,2,0.845
+frozen+LR (AIDA+target),B7,B3,200,2,0.875
+LoRA,B7,B3,200,2,0.892
+LoRA (AIDA→target),B7,B3,200,2,0.927
+last-2-layers,B7,B3,200,2,0.868
+frozen+LR,B7,B3,all,0,0.858
+frozen+LR (AIDA+target),B7,B3,all,0,0.859
+LoRA,B7,B3,all,0,0.916
+LoRA (AIDA→target),B7,B3,all,0,0.919
+last-2-layers,B7,B3,all,0,0.887

@@ -1,0 +1,33 @@
+method,anchor,budget,paired_draws,query_donors,metric,delta,ci_low,ci_high
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,macro_f1,0.0,0.0,0.0
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,auroc,0.0,0.0,0.0
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,auprc,0.0,0.0,0.0
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,balanced_accuracy,0.0,0.0,0.0
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,macro_f1,0.0,0.0,0.0
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,auroc,0.0,0.0,0.0
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,auprc,0.0,0.0,0.0
+FFN LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,balanced_accuracy,0.0,0.0,0.0
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,0,1,20,macro_f1,-0.5162907268170427,-0.6666666666666667,-0.358664772727273
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,0,1,20,auroc,-0.17000000000000004,-0.3752499999999999,-0.01999999999999996
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,0,1,20,auprc,-0.14401709401709395,-0.2831384834528217,-0.01666666666666666
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,0,1,20,balanced_accuracy,-0.3500000000000001,-0.5,-0.19999999999999996
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,20,3,20,macro_f1,-0.39768468323368505,-0.5188074352548037,-0.2820691968625742
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,20,3,20,auroc,-0.1666666666666667,-0.3433333333333333,-0.016666666666666663
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,20,3,20,auprc,-0.1838260813260814,-0.34395674777292423,-0.017470779220779283
+Fixed-bag AdamW · 24 cells / 256 tokens,Frozen LR · 24 cells / 256 tokens,20,3,20,balanced_accuracy,-0.30000000000000004,-0.39999999999999997,-0.19999999999999998
+LayerNorm,Frozen LR · 24 cells / 256 tokens,0,1,20,macro_f1,0.0,0.0,0.0
+LayerNorm,Frozen LR · 24 cells / 256 tokens,0,1,20,auroc,0.0,0.0,0.0
+LayerNorm,Frozen LR · 24 cells / 256 tokens,0,1,20,auprc,0.0,0.0,0.0
+LayerNorm,Frozen LR · 24 cells / 256 tokens,0,1,20,balanced_accuracy,0.0,0.0,0.0
+LayerNorm,Frozen LR · 24 cells / 256 tokens,20,3,20,macro_f1,0.0,0.0,0.0
+LayerNorm,Frozen LR · 24 cells / 256 tokens,20,3,20,auroc,0.0,0.0,0.0
+LayerNorm,Frozen LR · 24 cells / 256 tokens,20,3,20,auprc,0.0,0.0,0.0
+LayerNorm,Frozen LR · 24 cells / 256 tokens,20,3,20,balanced_accuracy,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,macro_f1,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,auroc,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,auprc,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,0,1,20,balanced_accuracy,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,macro_f1,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,auroc,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,auprc,0.0,0.0,0.0
+Q/V LoRA,Frozen LR · 24 cells / 256 tokens,20,3,20,balanced_accuracy,0.0,0.0,0.0
