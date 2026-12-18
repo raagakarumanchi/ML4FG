@@ -1,0 +1,5 @@
+rank,encoder_lr,training_cells_per_donor,validation_auroc,validation_macro_f1,best_epoch,selected
+4,0.0003,12,0.875,0.5636363636363637,4,False
+8,0.0003,12,0.875,0.5636363636363637,4,False
+8,0.0001,12,0.875,0.5636363636363637,4,False
+8,0.0003,24,1.0,0.3333333333333333,1,True

@@ -1,0 +1,25 @@
+method,budget,draw,split,donors,macro_f1,balanced_accuracy,accuracy,auroc,auprc
+Historical frozen LR,0,-1,source_test,8,0.873015873015873,0.875,0.875,1.0,1.0
+Historical frozen LR,0,-1,target_query,20,0.849624060150376,0.8500000000000001,0.85,0.94,0.9433119658119659
+Shrinkage LDA,0,-1,source_test,8,0.873015873015873,0.875,0.875,1.0,1.0
+Shrinkage LDA,0,-1,target_query,20,0.7442455242966752,0.75,0.75,0.91,0.9068650793650794
+Support-weighted LR,0,-1,source_test,8,0.873015873015873,0.875,0.875,1.0,1.0
+Support-weighted LR,0,-1,target_query,20,0.849624060150376,0.8500000000000001,0.85,0.94,0.9433119658119659
+Historical frozen LR,20,0,source_test,8,1.0,1.0,1.0,1.0,1.0
+Historical frozen LR,20,0,target_query,20,0.9,0.9,0.9,0.99,0.9909090909090909
+Shrinkage LDA,20,0,source_test,8,1.0,1.0,1.0,1.0,1.0
+Shrinkage LDA,20,0,target_query,20,0.849624060150376,0.8500000000000001,0.85,0.9199999999999999,0.9208444333444333
+Support-weighted LR,20,0,source_test,8,1.0,1.0,1.0,1.0,1.0
+Support-weighted LR,20,0,target_query,20,0.9,0.9,0.9,0.99,0.9909090909090909
+Historical frozen LR,20,1,source_test,8,1.0,1.0,1.0,1.0,1.0
+Historical frozen LR,20,1,target_query,20,0.9,0.9,0.9,0.98,0.9809090909090908
+Shrinkage LDA,20,1,source_test,8,1.0,1.0,1.0,1.0,1.0
+Shrinkage LDA,20,1,target_query,20,0.8,0.8,0.8,0.9299999999999999,0.9387412587412588
+Support-weighted LR,20,1,source_test,8,1.0,1.0,1.0,1.0,1.0
+Support-weighted LR,20,1,target_query,20,0.9,0.9,0.9,0.98,0.9809090909090908
+Historical frozen LR,20,2,source_test,8,0.873015873015873,0.875,0.875,1.0,1.0
+Historical frozen LR,20,2,target_query,20,0.7442455242966752,0.75,0.75,0.9500000000000001,0.9497222222222222
+Shrinkage LDA,20,2,source_test,8,0.873015873015873,0.875,0.875,1.0,1.0
+Shrinkage LDA,20,2,target_query,20,0.7442455242966752,0.75,0.75,0.94,0.943311965811966
+Support-weighted LR,20,2,source_test,8,0.873015873015873,0.875,0.875,1.0,1.0
+Support-weighted LR,20,2,target_query,20,0.7442455242966752,0.75,0.75,0.9500000000000001,0.9497222222222222

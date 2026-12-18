@@ -1,0 +1,17 @@
+method,reference,budget,support_draws,evaluated_donors,metric,delta,ci_low,ci_high
+Shrinkage LDA,Historical frozen LR,0,1,20,macro_f1,-0.10537853585370072,-0.2795450163871216,0.05373427368312278
+Shrinkage LDA,Historical frozen LR,0,1,20,auroc,-0.029999999999999916,-0.12,0.0
+Shrinkage LDA,Historical frozen LR,0,1,20,auprc,-0.03644688644688643,-0.13191666666666663,1.1102230246251565e-16
+Shrinkage LDA,Historical frozen LR,0,1,20,balanced_accuracy,-0.10000000000000009,-0.25,0.050000000000000044
+Support-weighted LR,Historical frozen LR,0,1,20,macro_f1,0.0,0.0,0.0
+Support-weighted LR,Historical frozen LR,0,1,20,auroc,0.0,0.0,0.0
+Support-weighted LR,Historical frozen LR,0,1,20,auprc,0.0,0.0,0.0
+Support-weighted LR,Historical frozen LR,0,1,20,balanced_accuracy,0.0,0.0,0.0
+Shrinkage LDA,Historical frozen LR,20,3,20,macro_f1,-0.05012531328320802,-0.1553936050155679,0.03341687552213868
+Shrinkage LDA,Historical frozen LR,20,3,20,auroc,-0.04333333333333341,-0.14175000000000001,0.0
+Shrinkage LDA,Historical frozen LR,20,3,20,auprc,-0.03954758204758194,-0.11208877233877233,3.700743415417188e-17
+Shrinkage LDA,Historical frozen LR,20,3,20,balanced_accuracy,-0.04999999999999997,-0.15000000000000005,0.033333333333333326
+Support-weighted LR,Historical frozen LR,20,3,20,macro_f1,0.0,0.0,0.0
+Support-weighted LR,Historical frozen LR,20,3,20,auroc,0.0,0.0,0.0
+Support-weighted LR,Historical frozen LR,20,3,20,auprc,0.0,0.0,0.0
+Support-weighted LR,Historical frozen LR,20,3,20,balanced_accuracy,0.0,0.0,0.0
