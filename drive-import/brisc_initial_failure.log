@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/content/ml4fg_code/run_brisc.py", line 16, in <module>
+    sc=SingleCell(b,num_threads=8).skip_qc().hvg().normalize(method="logCP10k").pca().neighbors().shared_neighbors().cluster(resolution=[0.5,1.0]).umap(seed=0)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/brisc/single_cell.py", line 424, in __init__
+    setattr(self, attr, pl.from_pandas(
+                        ^^^^^^^^^^^^^^^
+  File "/content/ml4fg_env/lib/python3.11/site-packages/polars/convert/general.py", line 725, in from_pandas
+    pandas_to_pydf(
+  File "/content/ml4fg_env/lib/python3.11/site-packages/polars/_utils/construction/dataframe.py", line 1140, in pandas_to_pydf
+    _check_pandas_columns(data, include_index=include_index)
+  File "/content/ml4fg_env/lib/python3.11/site-packages/polars/_utils/construction/dataframe.py", line 1126, in _check_pandas_columns
+    raise ValueError(msg)
+ValueError: Pandas indices and column names must not overlap.

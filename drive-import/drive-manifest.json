@@ -1,0 +1,721 @@
+{
+  "source_folder": "https://drive.google.com/drive/folders/1heI7Lbs-EC2CCJ4pKFzearKWeG6tTMvy",
+  "import_date": "2026-11-12",
+  "files": [
+    {
+      "path": "Japanese_catalog_preparation.log",
+      "drive_id": "1-oqdBiPwXVL52MBJfIskML2BhBocHfrz",
+      "url": "https://drive.google.com/file/d/1-oqdBiPwXVL52MBJfIskML2BhBocHfrz/view?usp=drivesdk",
+      "size_bytes": 1742,
+      "storage": "git",
+      "sha256": "52a21408ce0f2dac40980eff968f3293197a14257f815fd62229f6baab43511c"
+    },
+    {
+      "path": "ML4FG_expanded_RNA_rerun.zip",
+      "drive_id": "1-rIcLCxp9EDl16M1_mlVPk4yp8OueUWT",
+      "url": "https://drive.google.com/file/d/1-rIcLCxp9EDl16M1_mlVPk4yp8OueUWT/view?usp=drivesdk",
+      "size_bytes": 76709,
+      "storage": "git",
+      "sha256": "a04d58d4e9c83bec113cc44129866a0707acd4ca208abc2598d07075f9d277ea"
+    },
+    {
+      "path": "run_cima_scgpt.py",
+      "drive_id": "1wDnwqjOQ3u68rQQ7iEYG33HQWMiMHDqF",
+      "url": "https://drive.google.com/file/d/1wDnwqjOQ3u68rQQ7iEYG33HQWMiMHDqF/view?usp=drivesdk",
+      "size_bytes": 3980,
+      "storage": "git",
+      "sha256": "1c4e098e347d38856d37c6e6122bccc995ae0ec174bdf1d9c52e39ea8af75737"
+    },
+    {
+      "path": "run_cima_tf.py",
+      "drive_id": "1hcED_G2_gcK6LGJ0zHGatxy1yEM4WPwc",
+      "url": "https://drive.google.com/file/d/1hcED_G2_gcK6LGJ0zHGatxy1yEM4WPwc/view?usp=drivesdk",
+      "size_bytes": 6353,
+      "storage": "git",
+      "sha256": "7ba0e46fff4d6bcd8b6cb1771ddf663eb153127af5e89f83b92051843f172ce5"
+    },
+    {
+      "path": "Japanese_catalog_smoke_runtime.log",
+      "drive_id": "1oLJOOdk7fD14XPbxEbHDHsmPZU-6CnPX",
+      "url": "https://drive.google.com/file/d/1oLJOOdk7fD14XPbxEbHDHsmPZU-6CnPX/view?usp=drivesdk",
+      "size_bytes": 145,
+      "storage": "git",
+      "sha256": "a5892814467feae78991bbcaf9ee9b3b9d377a5bbad945639b33bdea8c4a2582"
+    },
+    {
+      "path": "Japanese_catalog_preparation_status.json",
+      "drive_id": "196O5UC5c57pLw67sLgIpyD7A2QazcNuf",
+      "url": "https://drive.google.com/file/d/196O5UC5c57pLw67sLgIpyD7A2QazcNuf/view?usp=drivesdk",
+      "size_bytes": 98,
+      "storage": "git",
+      "sha256": "d70d08751fb541ae1560e91108085b07c759d0d2cf21d64576569148aee36ab1"
+    },
+    {
+      "path": "prepare_japanese.py",
+      "drive_id": "1i_7QjlPmvYa9Yn8sE9_dmKUktGESuzQf",
+      "url": "https://drive.google.com/file/d/1i_7QjlPmvYa9Yn8sE9_dmKUktGESuzQf/view?usp=drivesdk",
+      "size_bytes": 7949,
+      "storage": "git",
+      "sha256": "335c1df9cd3b63dbbb564459152260ae8500cb34b9e1fe6522dedf56ee6ce33f"
+    },
+    {
+      "path": "scgpt.log",
+      "drive_id": "14WXUgfPZFWe5Dr6TBB4QRiFzqvoo2qjr",
+      "url": "https://drive.google.com/file/d/14WXUgfPZFWe5Dr6TBB4QRiFzqvoo2qjr/view?usp=drivesdk",
+      "size_bytes": 204132,
+      "storage": "git",
+      "sha256": "f8c693c03c55b3774812f978d706212cc38c0449bb4abf1002ef8b6d53c362eb"
+    },
+    {
+      "path": "Japanese_catalog_smoke_initial_failure.log",
+      "drive_id": "1okljvqtjCPK67BaQHJS6Y6o_ND7S16Yp",
+      "url": "https://drive.google.com/file/d/1okljvqtjCPK67BaQHJS6Y6o_ND7S16Yp/view?usp=drivesdk",
+      "size_bytes": 4750,
+      "storage": "git",
+      "sha256": "aec78f275d365abae294c6aa5c92688c4594ce7c23f97d35f551be468b9eb639"
+    },
+    {
+      "path": "scgpt_status.json",
+      "drive_id": "1xe-mnrEfaGYauYDqJbnxgFeU_bdVt87S",
+      "url": "https://drive.google.com/file/d/1xe-mnrEfaGYauYDqJbnxgFeU_bdVt87S/view?usp=drivesdk",
+      "size_bytes": 91,
+      "storage": "git",
+      "sha256": "e5fb4972961278b50079e9a9639ef3f7dbc54d91dee59f3621583d11cfe4364f"
+    },
+    {
+      "path": "brisc.log",
+      "drive_id": "13ta1PPU7-6q3jxXytipfDM6VAfti-tUi",
+      "url": "https://drive.google.com/file/d/13ta1PPU7-6q3jxXytipfDM6VAfti-tUi/view?usp=drivesdk",
+      "size_bytes": 99,
+      "storage": "git",
+      "sha256": "2ff4fe4d6fbbf5cf8bd039ebedc11a7d546c28b3c71d0f6b71c0cd02e46f2e3b"
+    },
+    {
+      "path": "brisc_status.json",
+      "drive_id": "1XRVJyWvNt0upOY9Cni9yQKujkL6GHYzu",
+      "url": "https://drive.google.com/file/d/1XRVJyWvNt0upOY9Cni9yQKujkL6GHYzu/view?usp=drivesdk",
+      "size_bytes": 43,
+      "storage": "git",
+      "sha256": "27895e603fe50c5fd1da1f086dcc5d1575a8617f24ad337c16b797d6e09bc81c"
+    },
+    {
+      "path": "Japanese_catalog_initial_preparation.log",
+      "drive_id": "1_KRgVqFRhr47Ah8FeVwpijSrbCga9owB",
+      "url": "https://drive.google.com/file/d/1_KRgVqFRhr47Ah8FeVwpijSrbCga9owB/view?usp=drivesdk",
+      "size_bytes": 210,
+      "storage": "git",
+      "sha256": "a6d2c9fcb6ec32a2fa286b8d0fa1297d30e021ec365b5af49aa96e7c03ff67b0"
+    },
+    {
+      "path": "run_brisc.py",
+      "drive_id": "1KNIxfSU2uGT44io4f5i_02q5xW3IotHF",
+      "url": "https://drive.google.com/file/d/1KNIxfSU2uGT44io4f5i_02q5xW3IotHF/view?usp=drivesdk",
+      "size_bytes": 1656,
+      "storage": "git",
+      "sha256": "8ad4ed360a6109ce7abb7a0d10db0cfa63f3d5e92fa6d2794a1ab82eacd7eaab"
+    },
+    {
+      "path": "Japanese_catalog_comparison_status.json",
+      "drive_id": "19E_ABpAz0mBGu6F4ydhdqoEEoRT6vHQm",
+      "url": "https://drive.google.com/file/d/19E_ABpAz0mBGu6F4ydhdqoEEoRT6vHQm/view?usp=drivesdk",
+      "size_bytes": 58,
+      "storage": "git",
+      "sha256": "7b3a67447a343d7293505288eaa7d1611a3e0e8e4d4e68cac11f169f5e6fa2de"
+    },
+    {
+      "path": "Japanese_catalog_setup.log",
+      "drive_id": "1n9CQbiJQSJtF0vMX7Zwx4UhP9LUEWMY0",
+      "url": "https://drive.google.com/file/d/1n9CQbiJQSJtF0vMX7Zwx4UhP9LUEWMY0/view?usp=drivesdk",
+      "size_bytes": 149,
+      "storage": "git",
+      "sha256": "68357ad1dbf3bdfe58d876f7d02a348e5e02282195967bc2ca0e85446966b72c"
+    },
+    {
+      "path": "Japanese_catalog_RNA_manifest.json",
+      "drive_id": "1QLevULN9WWFY1Tv7nT3SesBdjAJXWMgA",
+      "url": "https://drive.google.com/file/d/1QLevULN9WWFY1Tv7nT3SesBdjAJXWMgA/view?usp=drivesdk",
+      "size_bytes": 18197,
+      "storage": "git",
+      "sha256": "2a149ce14ef35c023735ab24fe6770ad17145228f42491d831e38d145bb76605"
+    },
+    {
+      "path": "ML4FG_Japanese_catalog_extension.zip",
+      "drive_id": "1LNw0CcdEriXtn6Bv5dPyOkS3bzE-QQHr",
+      "url": "https://drive.google.com/file/d/1LNw0CcdEriXtn6Bv5dPyOkS3bzE-QQHr/view?usp=drivesdk",
+      "size_bytes": 9483,
+      "storage": "git",
+      "sha256": "8fefe467ea0bd528a9bc1a44950e10bb8ae752e9203cd6087d56bfbd593a65c8"
+    },
+    {
+      "path": "brisc_initial_failure.log",
+      "drive_id": "1LCjMh3R6TcFh_yPvTTLcyjuh6Z2qNz8m",
+      "url": "https://drive.google.com/file/d/1LCjMh3R6TcFh_yPvTTLcyjuh6Z2qNz8m/view?usp=drivesdk",
+      "size_bytes": 1014,
+      "storage": "git",
+      "sha256": "26821c9674ae72ff57d47fce2a84f6fabac3abc26236389770f14ebc52a3807e"
+    },
+    {
+      "path": "tf_environment.log",
+      "drive_id": "1y3oYSM3p6Oiec5pFdsUKuraxwIpjBazz",
+      "url": "https://drive.google.com/file/d/1y3oYSM3p6Oiec5pFdsUKuraxwIpjBazz/view?usp=drivesdk",
+      "size_bytes": 2703,
+      "storage": "git",
+      "sha256": "4a57289e54448ac3e84c1307a20333287f9386889b24d409636595daea2ea795"
+    },
+    {
+      "path": "prepare_cima.py",
+      "drive_id": "1DVeOF4oae6dBKqiSBO_ieExjabvwOHZe",
+      "url": "https://drive.google.com/file/d/1DVeOF4oae6dBKqiSBO_ieExjabvwOHZe/view?usp=drivesdk",
+      "size_bytes": 3770,
+      "storage": "git",
+      "sha256": "3bc9c4a8b0066be05c375bb5a5239700028f0d07a8f3cc3800a9b82435b3ee31"
+    },
+    {
+      "path": "cima_comparison_status.json",
+      "drive_id": "1iID2E41PMa7i9MGg_aZClo54zgJJyj4T",
+      "url": "https://drive.google.com/file/d/1iID2E41PMa7i9MGg_aZClo54zgJJyj4T/view?usp=drivesdk",
+      "size_bytes": 60,
+      "storage": "git",
+      "sha256": "14a2d711d925820c478de436e8477a0156a14fa3402a29337818f2bf61b10f52"
+    },
+    {
+      "path": "run_baselines.py",
+      "drive_id": "1lMB0R74dYGOhbc1gGeSFpuNx0_xtKsVs",
+      "url": "https://drive.google.com/file/d/1lMB0R74dYGOhbc1gGeSFpuNx0_xtKsVs/view?usp=drivesdk",
+      "size_bytes": 3570,
+      "storage": "git",
+      "sha256": "ca82d96250e3b0a913b70e354f9f2a4d033b44f391ad7c4276255beca6d113d1"
+    },
+    {
+      "path": "ML4FG_CIMA_TF_extension.zip",
+      "drive_id": "1gjwQ0ndvMurADHqEvBthbYyErUdQt0H1",
+      "url": "https://drive.google.com/file/d/1gjwQ0ndvMurADHqEvBthbYyErUdQt0H1/view?usp=drivesdk",
+      "size_bytes": 2749,
+      "storage": "git",
+      "sha256": "b9c76059d694a3b73ae72ddbad00228ff12e17db83c7acb4d43a5cfead6014ff"
+    },
+    {
+      "path": "ML4FG_CIMA_extension.zip",
+      "drive_id": "1DyR0zu6RkKCjJmyhfkbENCGj6IHKP9YG",
+      "url": "https://drive.google.com/file/d/1DyR0zu6RkKCjJmyhfkbENCGj6IHKP9YG/view?usp=drivesdk",
+      "size_bytes": 3716,
+      "storage": "git",
+      "sha256": "1c5fb55ece6aa777c3202f60c395f6932b22f60a8485089b97356ffd5be0acb2"
+    },
+    {
+      "path": "external_data_status.json",
+      "drive_id": "1SpAQUvOXXqlb19gQ8UnAFQvrGWUNkgf5",
+      "url": "https://drive.google.com/file/d/1SpAQUvOXXqlb19gQ8UnAFQvrGWUNkgf5/view?usp=drivesdk",
+      "size_bytes": 176,
+      "storage": "git",
+      "sha256": "0f23fa16013638a1656cc0a265d3b0eba6c6f1c02eeacf2ab53b2b95f8188277"
+    },
+    {
+      "path": "pipeline_status.json",
+      "drive_id": "1uu7aTqZEC4OHJm9ZJ5PWiTOOkRYac4T0",
+      "url": "https://drive.google.com/file/d/1uu7aTqZEC4OHJm9ZJ5PWiTOOkRYac4T0/view?usp=drivesdk",
+      "size_bytes": 39,
+      "storage": "git",
+      "sha256": "826c261fb373fd15eb0fcaed798b990786c188acb4f0780179599a926cdac614"
+    },
+    {
+      "path": "setup.log",
+      "drive_id": "1wEt_E7IN9Q4XHZ1qKfXHPBvT0xG4jR3S",
+      "url": "https://drive.google.com/file/d/1wEt_E7IN9Q4XHZ1qKfXHPBvT0xG4jR3S/view?usp=drivesdk",
+      "size_bytes": 5352,
+      "storage": "git",
+      "sha256": "2075fe1a28b78aadc83ff9479af87c48f4e20906b4317bfd83e29220fd21dffa"
+    },
+    {
+      "path": "code_bundle.zip",
+      "drive_id": "1iDBeL1PrKx05bC-zmkNkipFhUGai_IJt",
+      "url": "https://drive.google.com/file/d/1iDBeL1PrKx05bC-zmkNkipFhUGai_IJt/view?usp=drivesdk",
+      "size_bytes": 58020,
+      "storage": "git",
+      "sha256": "31109e04acd0849c8eac30ac82639eed19aded8bc46e0d10c38bea7ca2d36299"
+    },
+    {
+      "path": "brisc_exploratory/manifest.json",
+      "drive_id": "1KGsJZllzUo5-8eZWMR_bPW1eonjsCSIE",
+      "url": "https://drive.google.com/file/d/1KGsJZllzUo5-8eZWMR_bPW1eonjsCSIE/view?usp=drivesdk",
+      "size_bytes": 161,
+      "storage": "git",
+      "sha256": "1aa7aa9d7ea1ecd8c10664d19d6256637b5c7c4930d6579175521a80938d6fea"
+    },
+    {
+      "path": "brisc_exploratory/umap_split.png",
+      "drive_id": "1RYWmVjL7W-GitOne9nMB4WaAxgY21eQX",
+      "url": "https://drive.google.com/file/d/1RYWmVjL7W-GitOne9nMB4WaAxgY21eQX/view?usp=drivesdk",
+      "size_bytes": 484211,
+      "storage": "git",
+      "sha256": "9c1a591548420dd59a917d7363959eac6989b3aa58ef5add7749a70c70b5216a"
+    },
+    {
+      "path": "brisc_exploratory/umap_label.png",
+      "drive_id": "1O8j3gHVVjeefo3pnrxe4HvecZGGH_PM_",
+      "url": "https://drive.google.com/file/d/1O8j3gHVVjeefo3pnrxe4HvecZGGH_PM_/view?usp=drivesdk",
+      "size_bytes": 480596,
+      "storage": "git",
+      "sha256": "23c907eae102e99c7f9cc4fa1283966ef4a1a7f5a57fb66c27320a9158d321d5"
+    },
+    {
+      "path": "brisc_exploratory/umap_dataset.png",
+      "drive_id": "1MZAsYL41SyrVx44Rvrt8D1SURmdlXwVb",
+      "url": "https://drive.google.com/file/d/1MZAsYL41SyrVx44Rvrt8D1SURmdlXwVb/view?usp=drivesdk",
+      "size_bytes": 312111,
+      "storage": "git",
+      "sha256": "d334d64ffe90f50def312e1429b12fbe230742aab9dd6099d51a3e81abca4fca"
+    },
+    {
+      "path": "brisc_exploratory/umap_population.png",
+      "drive_id": "1IOkmmKWUWil_fQCuy40lJzQihrbIme_f",
+      "url": "https://drive.google.com/file/d/1IOkmmKWUWil_fQCuy40lJzQihrbIme_f/view?usp=drivesdk",
+      "size_bytes": 512564,
+      "storage": "git",
+      "sha256": "5d907ab3d54621be6567eeb30ce6a438dea4c6a948e8b7d23e3bff9812022fb0"
+    },
+    {
+      "path": "brisc_exploratory/umap.npy",
+      "drive_id": "1AfvZjpi6_K_0T0IoitTbwLo3v4lM2NmD",
+      "url": "https://drive.google.com/file/d/1AfvZjpi6_K_0T0IoitTbwLo3v4lM2NmD/view?usp=drivesdk",
+      "size_bytes": 160128,
+      "storage": "git",
+      "sha256": "1e69c38d4b307c6d510e604baa8cc4b0eba1eece2d566e882e05e26fe21ead1d"
+    },
+    {
+      "path": "brisc_exploratory/pca_exploratory.npy",
+      "drive_id": "1X68KhvlrjezdFd82Xi2_vQzTnChMpiO4",
+      "url": "https://drive.google.com/file/d/1X68KhvlrjezdFd82Xi2_vQzTnChMpiO4/view?usp=drivesdk",
+      "size_bytes": 4000128,
+      "storage": "git",
+      "sha256": "f7484234e8a834f19542ca531f5defa2dc4e05e139e3a7d5a112b3a7fda538e7"
+    },
+    {
+      "path": "brisc_exploratory/cells.csv",
+      "drive_id": "1hPLDz8V2MnoixrJGl3DUuik-rVTpOy9X",
+      "url": "https://drive.google.com/file/d/1hPLDz8V2MnoixrJGl3DUuik-rVTpOy9X/view?usp=drivesdk",
+      "size_bytes": 1506268,
+      "storage": "git",
+      "sha256": "a9c259d24974e7a2c4001480721d43fa6386cf48e8f4257ba7911f3b20b6bdfe"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_037.h5ad",
+      "drive_id": "1-zBNA40VBzDg__oRl7IKwLltI0XWm4-A",
+      "url": "https://drive.google.com/file/d/1-zBNA40VBzDg__oRl7IKwLltI0XWm4-A/view?usp=drivesdk",
+      "size_bytes": 3567494,
+      "storage": "git",
+      "sha256": "749698fb6303cfabea319d7420fa7db5a5e4ec0f3790c0b179d182f9ce8f7830"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_038.h5ad",
+      "drive_id": "1vD3f-ofHh35HskLoro37WsUXAXOh79kB",
+      "url": "https://drive.google.com/file/d/1vD3f-ofHh35HskLoro37WsUXAXOh79kB/view?usp=drivesdk",
+      "size_bytes": 3973144,
+      "storage": "git",
+      "sha256": "256d315c5475db1f014029a81ffd50974d70548bb64e4bcb08fc36a93a4a780b"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_036.h5ad",
+      "drive_id": "1-uPPE3TBtH-oQ-RpiUoFiYBNQUz1jnY4",
+      "url": "https://drive.google.com/file/d/1-uPPE3TBtH-oQ-RpiUoFiYBNQUz1jnY4/view?usp=drivesdk",
+      "size_bytes": 3510199,
+      "storage": "git",
+      "sha256": "13c4bba558dfd493c73c067a22087cc93a6023ffcdf0696df05dcbd138df7284"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_035.h5ad",
+      "drive_id": "1FT0mgDzUIv8FKoRX3jAUdAQZIHgHeMKO",
+      "url": "https://drive.google.com/file/d/1FT0mgDzUIv8FKoRX3jAUdAQZIHgHeMKO/view?usp=drivesdk",
+      "size_bytes": 3693822,
+      "storage": "git",
+      "sha256": "72a85bda9c405baf63927893dfc28f160a2baf2e34e92a13ee915a7bb3b1f4f7"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_031.h5ad",
+      "drive_id": "1vHE6JXiGXNoj5wv46XB3LrHxF3g9ztrU",
+      "url": "https://drive.google.com/file/d/1vHE6JXiGXNoj5wv46XB3LrHxF3g9ztrU/view?usp=drivesdk",
+      "size_bytes": 3616010,
+      "storage": "git",
+      "sha256": "b84a14518136c63d30b9712e27e705d16342d86cd9647703ce17a4474f6b7e68"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_033.h5ad",
+      "drive_id": "1kiZJsQB9rI6IKQuR5kMX4tKvHSH8A-mv",
+      "url": "https://drive.google.com/file/d/1kiZJsQB9rI6IKQuR5kMX4tKvHSH8A-mv/view?usp=drivesdk",
+      "size_bytes": 3677071,
+      "storage": "git",
+      "sha256": "24133c5e7a75a868c2d2881b81919eea49c35e0620c1762475aabbc96177345a"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_032.h5ad",
+      "drive_id": "1spdhsNN9q6Jmb4PZHU5JRJ0NS2HfIapd",
+      "url": "https://drive.google.com/file/d/1spdhsNN9q6Jmb4PZHU5JRJ0NS2HfIapd/view?usp=drivesdk",
+      "size_bytes": 3371449,
+      "storage": "git",
+      "sha256": "598bf4f7f688cb52a52a3948ebda6096d67efe5334e407b79287597480983ddc"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_030.h5ad",
+      "drive_id": "1cSxi1NGThDdJWze2a98_2VvvHa9FwJRy",
+      "url": "https://drive.google.com/file/d/1cSxi1NGThDdJWze2a98_2VvvHa9FwJRy/view?usp=drivesdk",
+      "size_bytes": 3718020,
+      "storage": "git",
+      "sha256": "3a2da6f587be01bbbe4dd0ffbac08189864a26676aa902f81450ed21fce8aa69"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_027.h5ad",
+      "drive_id": "1Jvx2pmibJgudIJ9WZczRetwSEWJnTica",
+      "url": "https://drive.google.com/file/d/1Jvx2pmibJgudIJ9WZczRetwSEWJnTica/view?usp=drivesdk",
+      "size_bytes": 3794946,
+      "storage": "git",
+      "sha256": "3ad773381d6a2afac402889bef6e6af42ff5055c8d1bfe644f5c44874df31c71"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_028.h5ad",
+      "drive_id": "1nAVdPym9DwCnf4tt1fq_szcGka7BWPAS",
+      "url": "https://drive.google.com/file/d/1nAVdPym9DwCnf4tt1fq_szcGka7BWPAS/view?usp=drivesdk",
+      "size_bytes": 3987559,
+      "storage": "git",
+      "sha256": "d06eff4099641743d3f0a0658d24ceaa7c6fd9f024868aa56a9e25b0d4872e65"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_026.h5ad",
+      "drive_id": "1iO96XoMLF8JdRTMsmTuMshu8VsmTjVbk",
+      "url": "https://drive.google.com/file/d/1iO96XoMLF8JdRTMsmTuMshu8VsmTjVbk/view?usp=drivesdk",
+      "size_bytes": 3865415,
+      "storage": "git",
+      "sha256": "93db297507d5b0e42dad71074588e31559d941874605f4866f0de0a75835b129"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_024.h5ad",
+      "drive_id": "1qz7xQ9EWqJV_PfEZ1WKzohe6z8dvRuwG",
+      "url": "https://drive.google.com/file/d/1qz7xQ9EWqJV_PfEZ1WKzohe6z8dvRuwG/view?usp=drivesdk",
+      "size_bytes": 3749179,
+      "storage": "git",
+      "sha256": "d8606ecbba722a39930925e076749b6eced3893d6407f5d044c8acefc6b25140"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_023.h5ad",
+      "drive_id": "13027VFcsOVsgLEGRV9tQEu7CdytO_2pV",
+      "url": "https://drive.google.com/file/d/13027VFcsOVsgLEGRV9tQEu7CdytO_2pV/view?usp=drivesdk",
+      "size_bytes": 3590354,
+      "storage": "git",
+      "sha256": "f6af0f01a920ede518e5a846b523173e8b3d303dcff2882d518d35e7cf337036"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_022.h5ad",
+      "drive_id": "1jt_QEDDcxUCLH6QwHngpyRDDjyGDb9Wd",
+      "url": "https://drive.google.com/file/d/1jt_QEDDcxUCLH6QwHngpyRDDjyGDb9Wd/view?usp=drivesdk",
+      "size_bytes": 3604118,
+      "storage": "git",
+      "sha256": "767de515e1f923fb76b0171a9ab7be0055bcdb6c71d1035071193a6d1c65c81a"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_017.h5ad",
+      "drive_id": "1KDQQBa5uZoO8hq3Y3J6w3h7EsIKGNNb1",
+      "url": "https://drive.google.com/file/d/1KDQQBa5uZoO8hq3Y3J6w3h7EsIKGNNb1/view?usp=drivesdk",
+      "size_bytes": 3368574,
+      "storage": "git",
+      "sha256": "58984dbce47c9e6712ee65069c5f30e100d63f15b1a4012fad20278bd786c454"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_021.h5ad",
+      "drive_id": "1T4CUfVz8Y72GpgT__8Bs76vjQwFderDc",
+      "url": "https://drive.google.com/file/d/1T4CUfVz8Y72GpgT__8Bs76vjQwFderDc/view?usp=drivesdk",
+      "size_bytes": 4083881,
+      "storage": "git",
+      "sha256": "1bc901f4f60cf50631c3b136fee9506acbf16068f1aa7c8b794e1fc1e753c9ef"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_019.h5ad",
+      "drive_id": "1UcZrVtweWwSDtLhzDNNOp75MUArwKp-W",
+      "url": "https://drive.google.com/file/d/1UcZrVtweWwSDtLhzDNNOp75MUArwKp-W/view?usp=drivesdk",
+      "size_bytes": 3752506,
+      "storage": "git",
+      "sha256": "a8ad506b82390954335bb0922ec08b8083260e0f130ce6392c8a2f61d9a57c51"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_018.h5ad",
+      "drive_id": "1SuDdzQksA5NtoJu_QUzTylZsovnFudYX",
+      "url": "https://drive.google.com/file/d/1SuDdzQksA5NtoJu_QUzTylZsovnFudYX/view?usp=drivesdk",
+      "size_bytes": 3860002,
+      "storage": "git",
+      "sha256": "eabd44185a041bccce7ca60e97a71df67235f4c97ce2f9c07d49f86f65bc1e11"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_016.h5ad",
+      "drive_id": "10CfWFAL5jb3UbT8tVI5wQ1KAHBt9iJR3",
+      "url": "https://drive.google.com/file/d/10CfWFAL5jb3UbT8tVI5wQ1KAHBt9iJR3/view?usp=drivesdk",
+      "size_bytes": 3858066,
+      "storage": "git",
+      "sha256": "6a9c3a6425b4db80b5070dd314a0bfd16500f9fbece91e00cee783c4740e4fa9"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_011.h5ad",
+      "drive_id": "1-2OV6OvaXu9Jqa3y3zC80GoZXZ1o9pDO",
+      "url": "https://drive.google.com/file/d/1-2OV6OvaXu9Jqa3y3zC80GoZXZ1o9pDO/view?usp=drivesdk",
+      "size_bytes": 3890167,
+      "storage": "git",
+      "sha256": "5a8aebc9a820b5851b5eef9c0c1a4f07eab1220e4dc8cc56049e9bc8c8e39b4e"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_010.h5ad",
+      "drive_id": "1Dxcgp11Y7ZEIDRoj7wH3PNAtjHADyKnQ",
+      "url": "https://drive.google.com/file/d/1Dxcgp11Y7ZEIDRoj7wH3PNAtjHADyKnQ/view?usp=drivesdk",
+      "size_bytes": 3587055,
+      "storage": "git",
+      "sha256": "3a682034b1c6c70f7fb44a9d93f30abde3d241648ade198172f3db30dbbe579a"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_006.h5ad",
+      "drive_id": "1L53xEjbbAOGq85z1nXixBqnAaRfTjZx-",
+      "url": "https://drive.google.com/file/d/1L53xEjbbAOGq85z1nXixBqnAaRfTjZx-/view?usp=drivesdk",
+      "size_bytes": 3571034,
+      "storage": "git",
+      "sha256": "08c8c0a37d4bbce06514219ad6a061ca5c046cd11a9453276d9a4abe342126c7"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_004.h5ad",
+      "drive_id": "1Vbs1YERfpNu-v6OeXOk91KVuHx57cuDO",
+      "url": "https://drive.google.com/file/d/1Vbs1YERfpNu-v6OeXOk91KVuHx57cuDO/view?usp=drivesdk",
+      "size_bytes": 3403968,
+      "storage": "git",
+      "sha256": "66311473f1faeb7d6ac3eeeb12223331be85e7401df0493c67a389c1f06f0d7a"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_009.h5ad",
+      "drive_id": "1f5kpt8LV9NHR11yzPH4-DLhKk4dfxWVb",
+      "url": "https://drive.google.com/file/d/1f5kpt8LV9NHR11yzPH4-DLhKk4dfxWVb/view?usp=drivesdk",
+      "size_bytes": 4062646,
+      "storage": "git",
+      "sha256": "3fcea3a2ea844e6efb5b9a8e399ec54632f791ebeeee40dda33a55257ddba1bc"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_005.h5ad",
+      "drive_id": "1PuKJfTfvPH_erDaG9OkDahMVxKTgDFw3",
+      "url": "https://drive.google.com/file/d/1PuKJfTfvPH_erDaG9OkDahMVxKTgDFw3/view?usp=drivesdk",
+      "size_bytes": 3381275,
+      "storage": "git",
+      "sha256": "a4f8e092ba65269f3238b644afb1853254f852bdd145d0b356e3586213811455"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_003.h5ad",
+      "drive_id": "15qEODhYRf2Tv9jxMU4Hb-2qgYqV8pUWM",
+      "url": "https://drive.google.com/file/d/15qEODhYRf2Tv9jxMU4Hb-2qgYqV8pUWM/view?usp=drivesdk",
+      "size_bytes": 3713564,
+      "storage": "git",
+      "sha256": "371437bc6b3ba57ed780154e2990a1d6dcea889cf139bc807007db631726984a"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_002.h5ad",
+      "drive_id": "1_DTl1wtiM_C2ERG3Ir5lwh-FYHHBP_nf",
+      "url": "https://drive.google.com/file/d/1_DTl1wtiM_C2ERG3Ir5lwh-FYHHBP_nf/view?usp=drivesdk",
+      "size_bytes": 3906137,
+      "storage": "git",
+      "sha256": "3ffc28f5084baa7045221dbe56cf268844ac4c105bfef584a0ebb46d2b934b50"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors/Todai_001.h5ad",
+      "drive_id": "1q53sMR-wpqbyXm-PfvwTZmEPSDlxxHyX",
+      "url": "https://drive.google.com/file/d/1q53sMR-wpqbyXm-PfvwTZmEPSDlxxHyX/view?usp=drivesdk",
+      "size_bytes": 3590330,
+      "storage": "git",
+      "sha256": "02a8363cee81875cd26e0d08f53adc5b8895134a8212977b6ddccbcd2874ae9a"
+    },
+    {
+      "path": "scgpt/full/embeddings/scgpt_cls_embeddings_rows.csv",
+      "drive_id": "1UlqolWVrhUt85fEVKNVzCdCTIchhYe8X",
+      "url": "https://drive.google.com/file/d/1UlqolWVrhUt85fEVKNVzCdCTIchhYe8X/view?usp=drivesdk",
+      "size_bytes": 3159672,
+      "storage": "git",
+      "sha256": "9deb2b4da81c569050e3af63e293647a0e3244e41ca7de2ab6fcec38a13589c1"
+    },
+    {
+      "path": "scgpt/full/embeddings/scgpt_cls_embeddings.npy",
+      "drive_id": "1QL_lB2Yt-LU1ECe2ngzByg3M5ERsgXla",
+      "url": "https://drive.google.com/file/d/1QL_lB2Yt-LU1ECe2ngzByg3M5ERsgXla/view?usp=drivesdk",
+      "size_bytes": 677234816,
+      "storage": "google_drive_link"
+    },
+    {
+      "path": "scgpt/full/data/counts_subset.h5ad",
+      "drive_id": "108eAZjEM2Ph0EUfnggJmBze7qebWjOJ-",
+      "url": "https://drive.google.com/file/d/108eAZjEM2Ph0EUfnggJmBze7qebWjOJ-/view?usp=drivesdk",
+      "size_bytes": 4017150764,
+      "storage": "google_drive_link"
+    },
+    {
+      "path": "scgpt/full/data/splits.csv",
+      "drive_id": "1ALKNu_ITuhavMN4RZflbWWHDNlU4LXrR",
+      "url": "https://drive.google.com/file/d/1ALKNu_ITuhavMN4RZflbWWHDNlU4LXrR/view?usp=drivesdk",
+      "size_bytes": 20012787,
+      "storage": "git",
+      "sha256": "b4f8465c09fe5cccba78a454f4484f37d00e2531e6be31bfb956eb19814db776"
+    },
+    {
+      "path": "scgpt/full/data/obs_meta.parquet",
+      "drive_id": "1E5jMRAJ4aq_OCwT-2s2Wi9Uye5QI8Qs1",
+      "url": "https://drive.google.com/file/d/1E5jMRAJ4aq_OCwT-2s2Wi9Uye5QI8Qs1/view?usp=drivesdk",
+      "size_bytes": 17939185,
+      "storage": "git",
+      "sha256": "e5f754184242736c9e61e6a2f32fbb73036bbe3a050d1c760e841595a658385b"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/best_model.pt",
+      "drive_id": "1_sYBt5iJEzwdUXWKhEUd3gb5YvBp8Bvv",
+      "url": "https://drive.google.com/file/d/1_sYBt5iJEzwdUXWKhEUd3gb5YvBp8Bvv/view?usp=drivesdk",
+      "size_bytes": 205385258,
+      "storage": "google_drive_link"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/args.json",
+      "drive_id": "1jr9iK82byde2hdvt0E63MMc9z87NE6eZ",
+      "url": "https://drive.google.com/file/d/1jr9iK82byde2hdvt0E63MMc9z87NE6eZ/view?usp=drivesdk",
+      "size_bytes": 1300,
+      "storage": "git",
+      "sha256": "c18e075e018140cb8b2d9029387b9de26607a5ce6a8ccabd6ead70cd76b95d60"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/vocab.json",
+      "drive_id": "1qGgdkz6V_HvsYOMwBktRrklm0ZxnCG-E",
+      "url": "https://drive.google.com/file/d/1qGgdkz6V_HvsYOMwBktRrklm0ZxnCG-E/view?usp=drivesdk",
+      "size_bytes": 1317639,
+      "storage": "git",
+      "sha256": "acca93d114ca62c3f0f50debbd23e8c87f0714f4737764454f6b2b13f2e8580f"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/.gitignore",
+      "drive_id": "1A-bem2Dm94EScABvreIcUHTCUHSQ6HYH",
+      "url": "https://drive.google.com/file/d/1A-bem2Dm94EScABvreIcUHTCUHSQ6HYH/view?usp=drivesdk",
+      "size_bytes": 1,
+      "storage": "git",
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/CACHEDIR.TAG",
+      "drive_id": "1n9pWVrT3bNlp5j9nXWUQ4JszZ_njOtMy",
+      "url": "https://drive.google.com/file/d/1n9pWVrT3bNlp5j9nXWUQ4JszZ_njOtMy/view?usp=drivesdk",
+      "size_bytes": 191,
+      "storage": "git",
+      "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/download/best_model.pt.metadata",
+      "drive_id": "15x0A5WTKDPvLOLT6byJs_5igRXsCNTUr",
+      "url": "https://drive.google.com/file/d/15x0A5WTKDPvLOLT6byJs_5igRXsCNTUr/view?usp=drivesdk",
+      "size_bytes": 125,
+      "storage": "git",
+      "sha256": "395a38fcfb23aa2b6b415430eef5766a322c0eced7750627a52a8ff140d5b8f1"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/download/vocab.json.metadata",
+      "drive_id": "19XV-RYvBOPFxrzUNl1WBj4LVOteOnQcI",
+      "url": "https://drive.google.com/file/d/19XV-RYvBOPFxrzUNl1WBj4LVOteOnQcI/view?usp=drivesdk",
+      "size_bytes": 101,
+      "storage": "git",
+      "sha256": "536ea442680a91c0152d6d06b74e79fa63ccb4a472e63a81465ce87121ef37f1"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/download/args.json.metadata",
+      "drive_id": "1DjroOBqYkfCxghzDzhns-wSAhKivVX1G",
+      "url": "https://drive.google.com/file/d/1DjroOBqYkfCxghzDzhns-wSAhKivVX1G/view?usp=drivesdk",
+      "size_bytes": 101,
+      "storage": "git",
+      "sha256": "1b6c709d48caaeacbe8a78c97d65f4ab29a67816ae9131507dd21885522662c8"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/download/vocab.json.lock",
+      "drive_id": "1i3yh5tzvsMZR_cZfSoBkyemKqsBZl3ED",
+      "url": "https://drive.google.com/file/d/1i3yh5tzvsMZR_cZfSoBkyemKqsBZl3ED/view?usp=drivesdk",
+      "size_bytes": 0,
+      "storage": "git",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/download/args.json.lock",
+      "drive_id": "13LcUee8nmR_I8ema_mgHHV6xaNVzrq0i",
+      "url": "https://drive.google.com/file/d/13LcUee8nmR_I8ema_mgHHV6xaNVzrq0i/view?usp=drivesdk",
+      "size_bytes": 0,
+      "storage": "git",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/download/best_model.pt.lock",
+      "drive_id": "1gyZjkvwONUvxXLe86AGxomNWVAI1yrF7",
+      "url": "https://drive.google.com/file/d/1gyZjkvwONUvxXLe86AGxomNWVAI1yrF7/view?usp=drivesdk",
+      "size_bytes": 0,
+      "storage": "git",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/trees/a24c237737a40f3720f75abb555489e9fe753be6.json",
+      "drive_id": "13FZgSSNmwGaIWUXHqcWouecx88n5R3TC",
+      "url": "https://drive.google.com/file/d/13FZgSSNmwGaIWUXHqcWouecx88n5R3TC/view?usp=drivesdk",
+      "size_bytes": 635,
+      "storage": "git",
+      "sha256": "e70f6172eaed8e4138e614371ceb3066a6b08068c62380c03d4ad38978a53e8f"
+    }
+  ],
+  "folders": [
+    {
+      "path": "external_data",
+      "url": "https://drive.google.com/drive/folders/1JS1Gm4_i9phOaBmN7xyrqokpRFxiEEwb"
+    },
+    {
+      "path": "brisc_exploratory",
+      "url": "https://drive.google.com/drive/folders/1sojqnoi1zPySZxmDI94Wt7K5lPxvx-lo"
+    },
+    {
+      "path": "scgpt",
+      "url": "https://drive.google.com/drive/folders/1PUCoWOq18jWSpTiR5sbl6RPtO6uZltQ7"
+    },
+    {
+      "path": "external_data/Japanese_catalog_donors",
+      "url": "https://drive.google.com/drive/folders/1igs5I2b1zM4VUI7yu6UgYgePC8stxnp1"
+    },
+    {
+      "path": "scgpt/full",
+      "url": "https://drive.google.com/drive/folders/186Q5vaGYXHa8xV-Lp00L9kFETOB-iyLi"
+    },
+    {
+      "path": "scgpt/full/figures",
+      "url": "https://drive.google.com/drive/folders/1hZ2Eyp0ohWOmmG9a1bNWmhET0O2gyrJy"
+    },
+    {
+      "path": "scgpt/full/results",
+      "url": "https://drive.google.com/drive/folders/1a8ymBxZfBwhMydylnnxeg3RIDiZg75uQ"
+    },
+    {
+      "path": "scgpt/full/embeddings",
+      "url": "https://drive.google.com/drive/folders/1jzB4V_ReeKrFyF28zj7aLmxWjWG1cA_t"
+    },
+    {
+      "path": "scgpt/full/model",
+      "url": "https://drive.google.com/drive/folders/19Hmz5Vu5d3zy1ntjQ4iWzvLzDa4PnHVM"
+    },
+    {
+      "path": "scgpt/full/data",
+      "url": "https://drive.google.com/drive/folders/1rrLhNgjT0wesxmqPFmjjoRlhoJh_W6vZ"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human",
+      "url": "https://drive.google.com/drive/folders/1tujCoF-NzSbOmMvULvxICGgRd23Uluxa"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache",
+      "url": "https://drive.google.com/drive/folders/1MhgqDWg-zStS_Zqs9F530F_nSuYdyB1O"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface",
+      "url": "https://drive.google.com/drive/folders/1OY8ALVlqURSAx1mQlcPwUSH9huGRLsGP"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/download",
+      "url": "https://drive.google.com/drive/folders/1z_KlQQIVgNi9u-ZuTDexriycckZZ2Hmp"
+    },
+    {
+      "path": "scgpt/full/model/scGPT_human/.cache/huggingface/trees",
+      "url": "https://drive.google.com/drive/folders/1DNB_0Hfc79Q2xlYHWZi_t_o1cwl8dgvq"
+    }
+  ]
+}
